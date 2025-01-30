@@ -1,0 +1,6 @@
+@ManoirIVAuthTest_HostAddress = http://localhost:5216
+
+GET {{ManoirIVAuthTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
