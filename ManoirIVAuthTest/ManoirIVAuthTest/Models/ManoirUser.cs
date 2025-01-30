@@ -1,4 +1,5 @@
 ﻿using ManoirIVAuthTest.DataAccess.Entities;
+using ManoirIVAuthTest.Models;
 using Microsoft.AspNetCore.Identity;
 
 namespace ManoirIVAuthTest.Authentication
