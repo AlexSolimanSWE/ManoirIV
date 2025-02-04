@@ -3,32 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserClaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\Models\\ManoirUserClaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\Models\\ManoirUserRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\dataaccess\\context\\manoirdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\dataaccess\\context\\manoirdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\Models\\ManoirRole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\models\\manoiruserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\models\\manoiruserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\models\\manoiruserlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\models\\manoiruserlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Entities\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\DataAccess\\Entities\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\models\\manoiruserclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\models\\manoiruserclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\Models\\ManoirUser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\models\\manoiruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\models\\manoiruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\dataaccess\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\dataaccess\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\models\\manoirrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\models\\manoirrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|c:\\users\\user\\documents\\github\\manoiriv\\manoirivauthtest\\manoirivauthtest\\manoirivauthtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EDC56D73-2420-4E93-AFFD-0EF0D2530298}|ManoirIVAuthTest\\ManoirIVAuthTest.csproj|solutionrelative:manoirivauthtest\\manoirivauthtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,11 +46,63 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManoirIVAuthTest",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+              "RelativeDocumentMoniker": "ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+              "RelativeToolTip": "ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-01-30T18:48:45.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManoirDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Context\\ManoirDbContext.cs",
+              "RelativeDocumentMoniker": "ManoirIVAuthTest\\DataAccess\\Context\\ManoirDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Context\\ManoirDbContext.cs",
+              "RelativeToolTip": "ManoirIVAuthTest\\DataAccess\\Context\\ManoirDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T18:24:00.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Program.cs",
+              "RelativeDocumentMoniker": "ManoirIVAuthTest\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Program.cs",
+              "RelativeToolTip": "ManoirIVAuthTest\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T18:21:23.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManoirUserLogin.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserLogin.cs",
+              "RelativeDocumentMoniker": "ManoirIVAuthTest\\Models\\ManoirUserLogin.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserLogin.cs",
+              "RelativeToolTip": "ManoirIVAuthTest\\Models\\ManoirUserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-30T18:08:24.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "ManoirUserClaim.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserClaim.cs",
               "RelativeDocumentMoniker": "ManoirIVAuthTest\\Models\\ManoirUserClaim.cs",
@@ -55,43 +115,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ManoirUserRole.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserRole.cs",
               "RelativeDocumentMoniker": "ManoirIVAuthTest\\Models\\ManoirUserRole.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUserRole.cs",
               "RelativeToolTip": "ManoirIVAuthTest\\Models\\ManoirUserRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T22:43:32.264Z"
+              "WhenOpened": "2025-01-29T22:43:32.264Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "ManoirRole.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirRole.cs",
               "RelativeDocumentMoniker": "ManoirIVAuthTest\\Models\\ManoirRole.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirRole.cs",
               "RelativeToolTip": "ManoirIVAuthTest\\Models\\ManoirRole.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T21:43:06Z"
+              "WhenOpened": "2025-01-29T21:43:06Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "RoleContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs",
-              "RelativeDocumentMoniker": "ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs",
-              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs",
-              "RelativeToolTip": "ManoirIVAuthTest\\DataAccess\\Context\\RoleContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T21:36:18.933Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Role.cs",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\DataAccess\\Entities\\Role.cs",
               "RelativeDocumentMoniker": "ManoirIVAuthTest\\DataAccess\\Entities\\Role.cs",
@@ -99,7 +149,8 @@
               "RelativeToolTip": "ManoirIVAuthTest\\DataAccess\\Entities\\Role.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T21:34:13.948Z"
+              "WhenOpened": "2025-01-29T21:34:13.948Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -109,21 +160,10 @@
               "RelativeDocumentMoniker": "ManoirIVAuthTest\\Models\\ManoirUser.cs",
               "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Models\\ManoirUser.cs",
               "RelativeToolTip": "ManoirIVAuthTest\\Models\\ManoirUser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T21:18:48.933Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WeatherForecastController.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs",
-              "RelativeDocumentMoniker": "ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs",
-              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs",
-              "RelativeToolTip": "ManoirIVAuthTest\\Controllers\\WeatherForecastController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-01-29T21:15:02.463Z"
+              "WhenOpened": "2025-01-29T21:18:48.933Z",
+              "EditorCaption": ""
             }
           ]
         }

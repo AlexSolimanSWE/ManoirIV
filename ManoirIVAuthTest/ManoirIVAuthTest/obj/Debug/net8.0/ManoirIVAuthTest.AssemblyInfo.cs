@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ManoirIVAuthTest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8799905dc9d769983caa753fed22e6bf1bdcee30")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d54670b8c0ece70c9314aefdd4ef71bcc55a393c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ManoirIVAuthTest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ManoirIVAuthTest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
