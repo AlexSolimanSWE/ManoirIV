@@ -16,6 +16,7 @@ class Appartement extends Model
         'nb_pieces',
         'balcon',
         'immeuble_id',
+        'available',
     ];
 
     public function immeuble()
@@ -24,6 +25,7 @@ class Appartement extends Model
     }
     protected $casts = [
         'balcon' => 'boolean',
+        'available' => 'boolean',
     ];
 
 

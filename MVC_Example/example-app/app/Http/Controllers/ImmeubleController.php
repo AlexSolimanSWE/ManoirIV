@@ -68,11 +68,13 @@ class ImmeubleController extends Controller
     /**
      * Show the form for editing the specified resource.
      */
-    public function edit(Immeuble $immeuble)
+    public function edit($id)
     {
         if (!Auth::check() || Auth::user()->role !== 'admin') {
             abort(403, 'Action non autorisée.');
         }
+            $immeuble = Immeuble::findOrFail($id);
+
         //
         return view('immeubles.edit', compact('immeuble'));
     }
