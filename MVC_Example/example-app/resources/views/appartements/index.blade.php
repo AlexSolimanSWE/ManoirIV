@@ -17,7 +17,11 @@
         <tbody>
             @foreach ($appartements as $appartement)
                 <tr>
-                    <td>{{ $appartement->name }}</td>
+                    <td>
+                        <a href="{{ route('appartements.show', ['immeuble' => $immeuble->id, 'appartement' => $appartement->id]) }}">
+                            {{ $appartement->name }}
+                        </a>
+                    </td>
                     <td>{{ $appartement->etage }}</td>
                     <td>{{ $appartement->nb_pieces }}</td>
                     <td>{{ $appartement->balcon  ? 'Oui' : 'Non'}}</td>

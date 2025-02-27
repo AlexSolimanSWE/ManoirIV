@@ -5,6 +5,7 @@ use Illuminate\Support\Facades\Auth;
 use App\Http\Controllers\ImmeubleController;
 use App\Http\Controllers\AppartementController;
 use App\Http\Controllers\MessageSndController;
+use App\Http\Controllers\FileController;
 
 Route::get('/', function () {
     return view('home');
@@ -41,4 +42,7 @@ Route::get('/immeubles', [ImmeubleController::class, 'index'])->name('immeubles.
     Route::get('/immeubles/{immeuble}', [ImmeubleController::class, 'show'])->name('immeubles.show');
     Route::get('/appartements/create', [AppartementController::class, 'create'])->name('appartements.create');
     Route::post('/appartements', [AppartementController::class, 'store'])->name('appartements.store');
-
+    Route::get('/immeubles/{immeuble}/appartements/{appartement}', 
+    [AppartementController::class, 'show'])->name('appartements.show');
+    Route::post('/appartements/{appartement}/apply', [AppartementController::class, 'apply'])->name('appartements.apply');
+    Route::get('/files', [FileController::class, 'index'])->name('files.index');

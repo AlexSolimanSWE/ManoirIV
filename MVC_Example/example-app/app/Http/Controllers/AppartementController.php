@@ -6,6 +6,9 @@ use App\Models\Appartement;
 use App\Models\Immeuble;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use App\Models\Contrat;
+use App\Models\Coproprietaire;
+
 class AppartementController extends Controller
 {
     /**
@@ -56,11 +59,10 @@ class AppartementController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Appartement $appartement)
-    {
-        //
-        return view('appartements.show', compact('appartement'));
-    }
+    public function show(Immeuble $immeuble, Appartement $appartement) 
+{
+    return view('appartements.show', compact('immeuble', 'appartement'));
+}
 
     /**
      * Show the form for editing the specified resource.
@@ -114,4 +116,37 @@ class AppartementController extends Controller
         $appartement->delete();
         return redirect()->route('appartements.index')->with('success','');
     }
+
+     /**
+     * Postuler en tant que coprop.
+     */
+
+    public function apply(Appartement $appartement)
+{
+    
+    $user = Auth::user();
+
+    $coproprietaire = Coproprietaire::firstOrCreate(
+        ['nom' => $user->name] 
+    );
+
+    if (!$appartement->available) {
+        return redirect()->back()->with('error', 'Cet appartement n\'est plus disponible.');
+    }
+
+  
+    Contrat::create([
+        'cpp_id' => $coproprietaire->id, 
+        'imm_id' => $appartement->immeuble_id, 
+        'app_id' => $appartement->id, 
+    ]);
+
+
+    $appartement->update(['available' => false]);
+
+    return redirect()->route('appartements.show', [$appartement->immeuble_id, $appartement->id])
+                     ->with('success', 'Votre candidature a été envoyée avec succès.');
+}
+
+    
 }
