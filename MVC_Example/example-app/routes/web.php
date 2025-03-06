@@ -6,7 +6,8 @@ use App\Http\Controllers\ImmeubleController;
 use App\Http\Controllers\AppartementController;
 use App\Http\Controllers\MessageSndController;
 use App\Http\Controllers\FileController;
-
+use App\Http\Controllers\LinkController;
+use App\Http\Controllers\LawController;
 Route::get('/', function () {
     return view('home');
 });
@@ -46,3 +47,5 @@ Route::get('/immeubles', [ImmeubleController::class, 'index'])->name('immeubles.
     [AppartementController::class, 'show'])->name('appartements.show');
     Route::post('/appartements/{appartement}/apply', [AppartementController::class, 'apply'])->name('appartements.apply');
     Route::get('/files', [FileController::class, 'index'])->name('files.index');
+    Route::get('/links', [LinkController::class, 'index'])->name('links.index');
+    Route::get('/laws', [LawController::class, 'index'])->name('laws.index');

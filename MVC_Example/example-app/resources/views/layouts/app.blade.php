@@ -29,7 +29,7 @@
                 </button>
 
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <!-- Left Side Of Navbar -->
+                   <!-- Left Side Of Navbar --> 
                     <ul class="navbar-nav me-auto">
 
                     </ul>
@@ -66,6 +66,17 @@
                                         <li class="nav-item">
                                             <a class="nav-link" href="{{ route(name: 'contact') }}">Contactez-nous</a>
                                         </li>
+                                        <li class="nav-item dropdown">
+                                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                Informations 
+                                            </a>
+                                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                <li><a class="dropdown-item" href="{{ route('links.index') }}">Liens utiles</a></li>
+                                                <li><a class="dropdown-item" href="{{ route('files.index') }}">Documents utiles</a></li>
+                                                <li><a class="dropdown-item" href="{{ route('laws.index') }}">La copropriété et la loi</a></li>
+                                                <li><a class="dropdown-item" href="https://manoir4.com/Code Civil du Québec.pdf">Code Civil du Québec</a></li>
+                                            </ul>
+                                        </li>
                                     </ul>
                                     <li class="nav-item dropdown">
                                         <a id="navbarDropdown" class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" v-pre>
@@ -77,6 +88,7 @@
                                                 <a class="dropdown-item" href="{{ route('appartements.create') }}">
                                                     {{ __('Créer un Appartement') }}
                                                 </a>
+                                                
                                             @endif
                                     
                                             <a class="dropdown-item" href="{{ route('logout') }}"
