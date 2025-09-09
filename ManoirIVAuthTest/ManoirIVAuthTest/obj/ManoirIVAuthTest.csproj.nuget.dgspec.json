@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj": {}
+    "C:\\Users\\Alex\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj": {
+    "C:\\Users\\Alex\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+        "projectUniqueName": "C:\\Users\\Alex\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
         "projectName": "ManoirIVAuthTest",
-        "projectPath": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\User\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\obj\\",
+        "projectPath": "C:\\Users\\Alex\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\ManoirIVAuthTest.csproj",
+        "packagesPath": "C:\\Users\\Alex\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Alex\\Documents\\GitHub\\ManoirIV\\ManoirIVAuthTest\\ManoirIVAuthTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Alex\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
