@@ -5,16 +5,21 @@
 <h1 style="text-align: center;">La copropriété et la loi</h1>
 <div class="container mt-4">
     <input type="text" id="searchInput" class="form-control mb-3" placeholder="Chercher un document"> 
-
-    <ul id="fileContainer" class="list-unstyled">
-        @foreach ($laws as $law)
-        <li class="file-item mb-2">
-            <a href="{{ asset($law->path) }}" target="_blank" class="document-link" style="text-decoration: underline; color: blue;">
-                {{ $law->id . ' - ' . $law->title }}
-            </a>
-        </li>
-        @endforeach
-    </ul>
+    @if($laws->isEmpty())
+        <p>Aucun document disponible dans cette catégorie.</p>
+    @else
+        <ul id="fileContainer" class="list-unstyled">
+            @foreach ($laws as $law)
+                <li class="file-item mb-2">
+                    <a href="{{ route('law.view', $law->id) }}" target="_blank" class="document-link" style="text-decoration: underline; color: blue;">
+                        {{ $law->title }}
+                    </a>
+                </li>
+            @endforeach
+        </ul>
+    @endif
+   
+    
 </div>
 
 <script>

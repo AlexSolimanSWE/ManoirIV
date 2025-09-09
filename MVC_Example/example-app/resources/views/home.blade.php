@@ -2,35 +2,25 @@
 
 @section('content')
 
-<div class="container mt-4">
-    <div class="row justify-content-center">
-        <div class="col-md-8">
-            <div class="card">
-                
+<div class="video-container">
+    <video autoplay loop muted playsinline>
+        <source src="{{ asset('assets/background.webm') }}" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+</div>
 
-                <div class="card-body">
-                    @if (session('status'))
-                        <div class="alert alert-success" role="alert">
-                            {{ session('status') }}
-                        </div>
-                    @endif
+<div class="overlay"></div>
 
-                    @auth
-                    {{ __('Bienvenue au Manoir IV.') }}
-
-                    @else
-                    {{ __('Veuillez vous connecter.') }}
-                        
-                    @endauth
-                </div>
-            </div>
-            @auth
-            <div>
-                <a href="{{ route('immeubles.index') }}" class="btn btn-primary mt-4">Voir les immeubles</a>
-            </div>
-            @endauth
-        </div>
-        
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="welcome-container">
+        <h1>Bienvenue au Manoir IV</h1>
+        <p>Découvrez une communauté chaleureuse. </p>
+        @auth
+        <a href="{{ route('places.index') }}" class="btn btn-primary mt-4">Voir les alentours</a>
+        @else
+        <a href="{{ route('login') }}" class="btn btn-secondary mt-4">Se connecter</a>
+        @endauth
     </div>
 </div>
+
 @endsection

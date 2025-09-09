@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Law;
 use Illuminate\Http\Request;
-
+use Illuminate\Support\Facades\Auth;
 class LawController extends Controller
 {
     /**
@@ -12,10 +12,23 @@ class LawController extends Controller
      */
     public function index()
     {
+        if (!Auth::check()) {
+            return redirect()->route('login')->with('error', 'Vous devez être connecté pour voir les fichiers.');
+        }
+   
         $laws = Law::all();
         return view('laws.index', compact('laws'));
         //
     }
+
+    public function viewLaw($id)
+{
+    $law = Law::findOrFail($id);
+
+    return response($law->file_data)
+        ->header('Content-Type', 'application/pdf')
+        ->header('Content-Disposition', 'inline; filename="'.$law->title.'.pdf"');
+}
 
     /**
      * Show the form for creating a new resource.

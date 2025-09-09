@@ -2,6 +2,7 @@
 
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
+    @stack('styles')
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -22,7 +23,7 @@
         <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
             <div class="container">
                 <a class="navbar-brand" href="{{ url('/') }}">
-                    {{ config('app.name', 'Manoir') }}
+                    <img src="{{ asset('assets/logos/manoir.png') }}" alt="Logo" class="img-fluid" height="100" width="100">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="{{ __('Toggle navigation') }}">
                     <span class="navbar-toggler-icon"></span>
@@ -40,13 +41,13 @@
                         @guest
                             @if (Route::has('login'))
                                 <li class="nav-item">
-                                    <a class="nav-link" href="{{ route('login') }}">{{ __('Login') }}</a>
+                                    <a class="nav-link" href="{{ route('login') }}">{{ __('Se connecter') }}</a>
                                 </li>
                             @endif
 
                             @if (Route::has('register'))
                                 <li class="nav-item">
-                                    <a class="nav-link" href="{{ route('register') }}">{{ __('Register') }}</a>
+                                    <a class="nav-link" href="{{ route('register') }}">{{ __('Inscription') }}</a>
                                 </li>
                             @endif
                         @else
@@ -58,22 +59,24 @@
                                 <div class="collapse navbar-collapse" id="navbarNav">
                                     <ul class="navbar-nav ms-auto">
                                         <li class="nav-item">
-                                            <a class="nav-link active" aria-current="page" href="/">Accueil</a>
+                                            <a class="nav-link" href="{{ route('about') }}">
+                                                <img src="{{ asset('assets/logos/about_us.png') }}" alt="A propos" class="img-fluid" height="40" width="40">
+                                            </a>
                                         </li>
                                         <li class="nav-item">
-                                            <a class="nav-link" href="{{ route('about') }}">À propos</a>
-                                        </li>
-                                        <li class="nav-item">
-                                            <a class="nav-link" href="{{ route(name: 'contact') }}">Contactez-nous</a>
+                                            <a class="nav-link" href="{{ route(name: 'contact') }}">
+                                                <img src="{{ asset('assets/logos/contact_us.png') }}" alt="Contactez-nous" class="img-fluid" height="40" width="40">
+                                            </a>
                                         </li>
                                         <li class="nav-item dropdown">
                                             <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                                Informations 
+                                                <img src="{{ asset('assets/logos/documentation.png') }}" alt="Informations" class="img-fluid" height="35" width="35">
                                             </a>
                                             <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
                                                 <li><a class="dropdown-item" href="{{ route('links.index') }}">Liens utiles</a></li>
                                                 <li><a class="dropdown-item" href="{{ route('files.index') }}">Documents utiles</a></li>
                                                 <li><a class="dropdown-item" href="{{ route('laws.index') }}">La copropriété et la loi</a></li>
+                                                <li><a class="dropdown-item" href="{{ route('terminology.index') }}">Terminologie</a></li>
                                                 <li><a class="dropdown-item" href="https://manoir4.com/Code Civil du Québec.pdf">Code Civil du Québec</a></li>
                                             </ul>
                                         </li>
@@ -119,5 +122,6 @@
             @yield('content')
         </main>
     </div>
+    @stack('scripts')
 </body>
 </html>
