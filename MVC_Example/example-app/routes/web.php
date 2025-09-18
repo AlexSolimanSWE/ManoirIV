@@ -10,6 +10,7 @@ use App\Http\Controllers\LinkController;
 use App\Http\Controllers\LawController;
 use App\Http\Controllers\TerminologyController;
 use App\Http\Controllers\PlaceController;
+use App\Http\Controllers\RoomController;
 Route::get('/', function () {
     return view('home');
 });
@@ -68,3 +69,5 @@ Route::get('/immeubles', [ImmeubleController::class, 'index'])->name('immeubles.
     Route::put('/places/{place}', [PlaceController::class, 'update'])->name('places.update');
     Route::delete('/places/{place}', [PlaceController::class, 'destroy'])->name('places.destroy');
     Route::get('/places/{place}', [PlaceController::class, 'show'])->name('places.show');
+
+    Route::get('/rooms', [RoomController::class, 'index'])->name('rooms.index');

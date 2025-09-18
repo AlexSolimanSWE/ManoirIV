@@ -16,7 +16,10 @@
         <h1>Bienvenue au Manoir IV</h1>
         <p>Découvrez une communauté chaleureuse. </p>
         @auth
-        <a href="{{ route('places.index') }}" class="btn btn-primary mt-4">Voir les alentours</a>
+         <div class="d-flex gap-3 mt-4 justify-content-center">
+    <a href="{{ route('rooms.index') }}" class="btn btn-primary">Parcourer le Manoir</a>
+    <a href="{{ route('places.index') }}" class="btn btn-primary">Voir les alentours</a>
+</div>
         @else
         <a href="{{ route('login') }}" class="btn btn-secondary mt-4">Se connecter</a>
         @endauth

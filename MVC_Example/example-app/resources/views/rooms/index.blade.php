@@ -4,77 +4,98 @@
 <div class="rooms-container">
     @foreach($rooms as $room)
         <div class="room-card">
-            <h2>{{ $room->title }}</h2>
-            <p>{{ $room->description }}</p>
-
             <div class="video-wrapper">
                 <video 
-                    src="{{ asset('storage/' . $room->image) }}" 
+                    src="{{ asset('assets/rooms/' . $room->image) }}" 
                     muted 
                     loop 
                     preload="metadata"
-                    poster="{{ asset('assets/video_placeholder.jpg') }}" 
+                    playsinline
                 ></video>
+                <div class="video-overlay">
+                    <h2>{{ $room->title }}</h2>
+                    <p>{{ $room->description }}</p>
+                </div>
             </div>
         </div>
     @endforeach
 </div>
 @endsection
+
 <style>
+
+body {
+    margin: 0;
+    padding: 0;
+    background: url('{{ asset("assets/manoir2.png") }}') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
 .rooms-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     gap: 20px;
-    padding: 20px;
+    padding: 40px 0;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
 }
 
 .room-card {
-    background: #111;
-    color: #eee;
-    padding: 20px;
+    position: relative;
+    width: 80%;
+    max-width: 900px;
     border-radius: 12px;
-    text-align: center;
+    overflow: hidden;
+    background: rgba(0,0,0,0.6);
     box-shadow: 0 4px 10px rgba(0,0,0,0.5);
 }
 
 .video-wrapper {
     position: relative;
-    overflow: hidden;
-    border-radius: 12px;
-}
-
-video {
     width: 100%;
     height: auto;
-    border-radius: 12px;
-    display: block;
-    object-fit: cover;
-    pointer-events: none; /* Prevent accidental clicks */
+    overflow: hidden;
 }
 
-video:hover {
-    pointer-events: auto;
-}
-
-/* Play on hover */
 video {
-    transition: opacity 0.3s ease;
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
 }
-video:not(:hover) {
-    opacity: 0.85;
+
+.video-overlay {
+    position: absolute;
+    bottom: 15px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 10px 14px;
+    border-radius: 6px;
 }
-video:hover {
-    opacity: 1;
+
+
+.room-card .video-overlay {
+    left: 15px;
+    right: auto;
+    text-align: left;
+}
+
+.room-card:nth-child(even) .video-overlay {
+    right: 15px;
+    left: auto;
+    text-align: right;
 }
 </style>
+
 <script>
-document.querySelectorAll("video").forEach(video => {
-    video.addEventListener("mouseenter", () => {
-        video.play();
-    });
-    video.addEventListener("mouseleave", () => {
-        video.pause();
-        video.currentTime = 0; // Reset to first frame
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("video").forEach(video => {
+        video.addEventListener("mouseenter", () => video.play());
+        video.addEventListener("mouseleave", () => video.pause());
     });
 });
 </script>

@@ -4,8 +4,8 @@
 
 <?php
 $categories = ['general', 'entretien', 'finances', 'comportement'];
-$selectedCategory = request('category', 'Tous'); // Retain selected category
-$searchQuery = request('query', ''); // Retain search query
+$selectedCategory = request('category', 'Tous'); 
+$searchQuery = request('query', ''); 
 ?>
 
 <h1 style="text-align: center;">Catégories de Documents</h1>
@@ -13,7 +13,7 @@ $searchQuery = request('query', ''); // Retain search query
 <div class="container">
     <div class="row">    
         <div class="col-xs-8 col-xs-offset-2">
-            <form method="GET" action="{{ route('files.search') }}"> <!-- Updated action -->
+            <form method="GET" action="{{ route('files.search') }}"> 
                 <div class="input-group">
                     <div class="input-group-btn search-panel">
                         <select name="category" class="btn btn-default">

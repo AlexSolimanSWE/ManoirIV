@@ -165,15 +165,15 @@
     max-width: 650px;
     margin: 3rem auto;
     padding: 2rem;
-    background: rgba(255, 255, 255, 0.9); /* strong semi-transparent white */
+    background: rgba(255, 255, 255, 0.9); 
     border-radius: 15px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
     
-    /* Optional blur of background animation */
+   
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
 
-    /* Ensure text is dark enough */
+  
     color: #222;
 }
 .overlay-container h3 {
@@ -181,7 +181,7 @@
     margin-bottom: 1.5rem;
 }
 .video-container video {
-    filter: brightness(0.5); /* 1 = normal, lower = darker */
+    filter: brightness(0.5); 
 }
     </style>
 @endpush
