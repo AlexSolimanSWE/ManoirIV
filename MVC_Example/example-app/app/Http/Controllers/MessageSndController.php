@@ -25,7 +25,7 @@ class MessageSndController extends Controller
         ];
 
         Mail::send([], [], function ($message) use ($data) {
-            $message->to('alexandresoliman123@gmail.com')
+            $message->to('alexsoliman2002@gmail.com')
                 ->subject('Contact Message from ' . $data['name'])
                 ->html('<p>' . nl2br(e($data['message'])) . '</p>');
             $message->from($data['email'], $data['name']);

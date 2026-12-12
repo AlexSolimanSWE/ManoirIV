@@ -1,5 +1,5 @@
-<!doctype html>
 
+<!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
 <head>
     @stack('styles')
@@ -22,9 +22,13 @@
     <div id="app">
         <nav class="navbar navbar-expand-md navbar-light bg-white shadow-sm">
             <div class="container">
-                <a class="navbar-brand" href="{{ url('/') }}">
-                    <img src="{{ asset('assets/logos/manoir.png') }}" alt="Logo" class="img-fluid" height="100" width="100">
-                </a>
+               <a class="navbar-brand ms-0 me-auto" href="{{ url('/') }}">
+            <img src="{{ asset('assets/logos/manoir.png') }}" 
+                alt="Logo" 
+                class="img-fluid" 
+                eight="100" 
+                width="100">
+            </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="{{ __('Toggle navigation') }}">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -88,9 +92,7 @@
                                     
                                         <div class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
                                             @if(auth()->user() && auth()->user()->role === 'admin')
-                                                <a class="dropdown-item" href="{{ route('appartements.create') }}">
-                                                    {{ __('Créer un Appartement') }}
-                                                </a>
+                                               
                                                 
                                             @endif
                                     

@@ -1,12 +1,15 @@
 @extends('layouts.app')
 
 @section('content')
+
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Contactez-nous</title>
     <link rel="stylesheet" type="text/css" href="{{ asset('css/app.css') }}">
 </head>
+<div class="container content-box">
 <body>
     <div class="container">
         <h1>Contactez-nous</h1>
@@ -28,5 +31,27 @@
         </form>
     </div>
 </body>
+</div>
 </html>
 @endsection
+<style>
+body {
+    
+    margin: 0;
+    padding: 0;
+    background: url('{{ asset("assets/manoir1.png") }}') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.content-box {
+    
+    background: rgba(214, 214, 214, 0.8); /* semi-transparent white */
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    
+    
+}
+</style>
